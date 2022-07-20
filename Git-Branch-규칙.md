@@ -16,4 +16,4 @@
 - master 브랜치에서 분기하고, master 브랜치로 병합한다.
 - 명명 규칙: `hotfix/{issue_number}`
 
-<img width='800' src='https://user-images.githubusercontent.com/54898819/179944232-97426405-b1a5-4fcc-bb81-90fe5fffaaef.png'/>
+<img width='500' src='https://user-images.githubusercontent.com/54898819/179944232-97426405-b1a5-4fcc-bb81-90fe5fffaaef.png'/>
