@@ -15,3 +15,5 @@
 > 출시 버전에서 발생한 버그를 수정하는 브랜치
 - master 브랜치에서 분기하고, master 브랜치로 병합한다.
 - 명명 규칙: `hotfix/{issue_number}`
+
+<img src='https://user-images.githubusercontent.com/54898819/179944232-97426405-b1a5-4fcc-bb81-90fe5fffaaef.png'/>
